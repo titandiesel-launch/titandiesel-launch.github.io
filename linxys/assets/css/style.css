@@ -42,7 +42,7 @@ section{position:relative}
 /* nav */
 .nav{position:fixed;top:0;left:0;right:0;z-index:80;display:flex;align-items:center;justify-content:space-between;padding:18px var(--pad);transition:background .5s,backdrop-filter .5s}
 .nav.solid{background:rgba(6,8,10,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.nav .lock{height:44px;width:auto}
+.nav .lock{height:64px;width:auto}
 .nav ul{display:flex;gap:26px;list-style:none}
 .nav a{text-decoration:none;font:500 13px/1 Int;color:#c9d0d3;letter-spacing:.02em;position:relative;padding:6px 0}
 .nav a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--acc);transition:right .4s var(--ease)}
@@ -252,7 +252,7 @@ section{position:relative}
 .close video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
 .close:after{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 50% 50%,rgba(6,8,10,.2),rgba(6,8,10,.95))}
 .close .in{position:relative;z-index:2}
-.close img{height:clamp(54px,7vw,96px);width:auto;margin:0 auto 50px}
+.close img{height:clamp(110px,14vw,200px);width:auto;margin:0 auto 50px}
 .close h2{font-size:clamp(44px,8vw,130px)}
 .close p{margin-top:24px;font:600 clamp(15px,1.4vw,20px) Unb;color:var(--leaf)}
 footer{padding:40px var(--pad);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--mut);border-top:1px solid var(--line)}
@@ -264,7 +264,7 @@ footer{padding:40px var(--pad);display:flex;justify-content:space-between;gap:20
 .pre .pin{width:min(560px,80vw);display:flex;flex-direction:column;align-items:center;gap:30px}
 .pre svg{width:100%;height:80px;overflow:visible}
 .pre path{fill:none;stroke:var(--pulse);stroke-width:2;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 8px rgba(95,240,200,.8))}
-.pre img{height:30px;width:auto;opacity:0;transition:opacity .8s}
+.pre img{height:64px;width:auto;opacity:0;transition:opacity .8s}
 .pre.lit img{opacity:1}
 .pre span{font:600 11px Unb;letter-spacing:.3em;color:#5d676e}
 body.loading{overflow:hidden}
@@ -444,7 +444,7 @@ body.loading{overflow:hidden}
   .rail{display:none}
   .stage .shade{background:linear-gradient(0deg,rgba(6,8,10,.92) 0%,rgba(6,8,10,.55) 45%,rgba(6,8,10,.1) 75%)}
 }
-@media (max-width:560px){.cases{grid-template-columns:1fr}.nav .lock{height:26px}}
+@media (max-width:560px){.cases{grid-template-columns:1fr}.nav .lock{height:44px}}
 @media (prefers-reduced-motion:reduce){.grain{animation:none}.stage video{transition:opacity .3s}}
 
 /* ---------- portrait phones and tablets: show every 16:9 image whole, never a cropped slice ---------- */
